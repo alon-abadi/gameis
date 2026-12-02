@@ -40,11 +40,6 @@
     "release_date": "To be announced"
   },
   {
-    "SteamID": 5389830,
-    "name": "Card Sweeper",
-    "release_date": "Coming soon"
-  },
-  {
     "SteamID": 4525440,
     "name": "Cheese Pull",
     "release_date": "To be announced"
@@ -150,6 +145,11 @@
     "release_date": "Coming soon"
   },
   {
+    "SteamID": 5016950,
+    "name": "Hold'Em Back",
+    "release_date": "Coming soon"
+  },
+  {
     "SteamID": 4696050,
     "name": "HoverShot",
     "release_date": "Coming soon"
@@ -190,6 +190,11 @@
     "release_date": "Coming soon"
   },
   {
+    "SteamID": 5411420,
+    "name": "Luma Orb",
+    "release_date": "Coming soon"
+  },
+  {
     "SteamID": 2151850,
     "name": "Mikey & Grover's Unexpected Adventures",
     "release_date": "To be announced"
@@ -210,11 +215,6 @@
     "release_date": "To be announced"
   },
   {
-    "SteamID": 4838810,
-    "name": "My Mom Says I’m Fine",
-    "release_date": "Coming soon"
-  },
-  {
     "SteamID": 1678940,
     "name": "NEG: The Threefold Cord",
     "release_date": "To be announced"
@@ -223,11 +223,6 @@
     "SteamID": 2320730,
     "name": "Neon Death Drop",
     "release_date": "Coming soon"
-  },
-  {
-    "SteamID": 5068970,
-    "name": "NEXT OBJECTIVE",
-    "release_date": "To be announced"
   },
   {
     "SteamID": 2744430,
@@ -248,6 +243,11 @@
     "SteamID": 3343820,
     "name": "Oddballs",
     "release_date": "To be announced"
+  },
+  {
+    "SteamID": 5173260,
+    "name": "Paint Lab Simulator",
+    "release_date": "Coming soon"
   },
   {
     "SteamID": 3278170,
@@ -310,11 +310,6 @@
     "release_date": "To be announced"
   },
   {
-    "SteamID": 4891190,
-    "name": "The Citadel Must Hold",
-    "release_date": "To be announced"
-  },
-  {
     "SteamID": 2555300,
     "name": "The Clean Knife",
     "release_date": "Coming soon"
@@ -338,6 +333,11 @@
     "SteamID": 4706130,
     "name": "Typing In Love",
     "release_date": "Coming soon"
+  },
+  {
+    "SteamID": 4200060,
+    "name": "Tyrants Rafting",
+    "release_date": "To be announced"
   },
   {
     "SteamID": 3579340,

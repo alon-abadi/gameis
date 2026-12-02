@@ -4,6 +4,21 @@
       "SteamID": 4730280,
       "name": "Hellsino Pokerlike",
       "release_date": "Jan 14, 2027"
+    },
+    {
+      "SteamID": 2513270,
+      "name": "UvsU: You vs You",
+      "release_date": "Jan 21, 2027"
+    },
+    {
+      "SteamID": 5068970,
+      "name": "NEXT OBJECTIVE",
+      "release_date": "Jan 20, 2027"
+    },
+    {
+      "SteamID": 5555200,
+      "name": "Jetpack Mosaic: Fly & Build Together",
+      "release_date": "January 2027"
     }
   ],
   "2": [
@@ -13,7 +28,18 @@
       "release_date": "Feb 2, 2027"
     }
   ],
-  "3": [],
+  "3": [
+    {
+      "SteamID": 4838810,
+      "name": "My Mom Says I’m Fine",
+      "release_date": "March 2027"
+    },
+    {
+      "SteamID": 4984520,
+      "name": "Necro Heist",
+      "release_date": "Mar 4, 2027"
+    }
+  ],
   "4": [
     {
       "SteamID": 2577730,
@@ -114,6 +140,11 @@
       "SteamID": 5040850,
       "name": "Stay in Your Lane",
       "release_date": "Q2 2027"
+    },
+    {
+      "SteamID": 4891190,
+      "name": "The Citadel Must Hold",
+      "release_date": "2027"
     }
   ]
 }

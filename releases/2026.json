@@ -157,6 +157,16 @@
       "SteamID": 5020270,
       "name": "Digital Hunger",
       "release_date": "Nov 10, 2026"
+    },
+    {
+      "SteamID": 5389830,
+      "name": "Card Sweeper",
+      "release_date": "Nov 28, 2026"
+    },
+    {
+      "SteamID": 5537480,
+      "name": "SUFA: Strike Fighter",
+      "release_date": "Nov 27, 2026"
     }
   ],
   "12": [
@@ -266,6 +276,11 @@
       "SteamID": 3849930,
       "name": "Once Before Us",
       "release_date": "2026"
+    },
+    {
+      "SteamID": 4362490,
+      "name": "99 NIGHTS IN THE APOCALYPSE",
+      "release_date": "Q4 2026"
     }
   ]
 }
