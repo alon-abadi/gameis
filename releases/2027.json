@@ -19,6 +19,11 @@
       "SteamID": 5555200,
       "name": "Jetpack Mosaic: Fly & Build Together",
       "release_date": "January 2027"
+    },
+    {
+      "SteamID": 5133580,
+      "name": "ZOMBILLIONAIRE",
+      "release_date": "Jan 20, 2027"
     }
   ],
   "2": [
@@ -144,6 +149,26 @@
     {
       "SteamID": 4891190,
       "name": "The Citadel Must Hold",
+      "release_date": "2027"
+    },
+    {
+      "SteamID": 3034960,
+      "name": "Xenospore",
+      "release_date": "2027"
+    },
+    {
+      "SteamID": 3464670,
+      "name": "Dead Watch",
+      "release_date": "2027"
+    },
+    {
+      "SteamID": 4274830,
+      "name": "Dreamera: Figment of Dreams",
+      "release_date": "2027"
+    },
+    {
+      "SteamID": 5768420,
+      "name": "Heaven's Gambit",
       "release_date": "2027"
     }
   ]

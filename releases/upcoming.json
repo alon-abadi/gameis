@@ -27,7 +27,7 @@
   {
     "SteamID": 3157920,
     "name": "Blackfield",
-    "release_date": "To be announced"
+    "release_date": "Coming soon"
   },
   {
     "SteamID": 1211220,
@@ -90,11 +90,6 @@
     "release_date": "To be announced"
   },
   {
-    "SteamID": 3464670,
-    "name": "Dead Watch",
-    "release_date": "Coming soon"
-  },
-  {
     "SteamID": 3653660,
     "name": "Deck of Anubis",
     "release_date": "Coming soon"
@@ -103,11 +98,6 @@
     "SteamID": 2923140,
     "name": "Defcon Zero: Frontlines of Tomorrow",
     "release_date": "To be announced"
-  },
-  {
-    "SteamID": 4274830,
-    "name": "Dreamera: Figment of Dreams",
-    "release_date": "Coming soon"
   },
   {
     "SteamID": 1010910,
@@ -132,6 +122,11 @@
   {
     "SteamID": 3840300,
     "name": "Gamblers Arena",
+    "release_date": "Coming soon"
+  },
+  {
+    "SteamID": 5385750,
+    "name": "Geck REKT",
     "release_date": "Coming soon"
   },
   {
@@ -290,6 +285,11 @@
     "release_date": "Coming soon"
   },
   {
+    "SteamID": 4299460,
+    "name": "Sweepcremental",
+    "release_date": "Coming soon"
+  },
+  {
     "SteamID": 2509280,
     "name": "Swords And Shotguns",
     "release_date": "Coming soon"
@@ -358,11 +358,6 @@
     "SteamID": 4121450,
     "name": "Wyrmfall",
     "release_date": "To be announced"
-  },
-  {
-    "SteamID": 3034960,
-    "name": "Xenospore",
-    "release_date": "Coming soon"
   },
   {
     "SteamID": 3109010,
